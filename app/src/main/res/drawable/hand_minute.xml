@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Minute hand: long slender baton, pointing to 12 when drawn. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="600dp" android:height="600dp"
+    android:viewportWidth="1000" android:viewportHeight="1000">
+    <path
+        android:pathData="M500,88 C504,220 508,400 509,500 C508,516 504,538 500,552 C496,538 492,516 491,500 C492,400 496,220 500,88 Z"
+        android:fillColor="#2A2A2A" />
+    <path
+        android:pathData="M500,100 C502,230 505,405 506,500 C505,516 503,535 500,546 C497,535 495,516 494,500 C495,405 498,230 500,100 Z"
+        android:fillColor="#3C3C3C" android:fillAlpha="0.55" />
+</vector>

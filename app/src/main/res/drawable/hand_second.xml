@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Second hand: thin needle with a small diamond near the tip and a gold centre pin. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="600dp" android:height="600dp"
+    android:viewportWidth="1000" android:viewportHeight="1000">
+    <!-- needle -->
+    <path
+        android:pathData="M499.4,104 L500.6,104 L501.6,566 L498.4,566 Z"
+        android:fillColor="#1E1E1E" />
+    <!-- small diamond counterweight near the tip -->
+    <path
+        android:pathData="M500,120 L505.5,140 L500,160 L494.5,140 Z"
+        android:fillColor="#1E1E1E" />
+    <!-- gold centre pin (drawn last so it sits above every hand) -->
+    <path android:pathData="M500,500 m-15,0 a15,15 0 1,0 30,0 a15,15 0 1,0 -30,0 Z"
+        android:strokeColor="#8A6A18" android:strokeWidth="4">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:type="radial"
+                android:centerX="495" android:centerY="495"
+                android:gradientRadius="20">
+                <item android:offset="0.0" android:color="#FFF2C2" />
+                <item android:offset="0.55" android:color="#E3C268" />
+                <item android:offset="1.0" android:color="#B08A2A" />
+            </gradient>
+        </aapt:attr>
+    </path>
+</vector>

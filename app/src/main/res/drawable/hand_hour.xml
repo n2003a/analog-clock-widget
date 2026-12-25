@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Hour hand: short tapered baton, pointing to 12 when drawn. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="600dp" android:height="600dp"
+    android:viewportWidth="1000" android:viewportHeight="1000">
+    <path
+        android:pathData="M500,232 C506,320 515,410 516,500 C515,522 508,548 500,574 C492,548 485,522 484,500 C485,410 494,320 500,232 Z"
+        android:fillColor="#2A2A2A" />
+    <path
+        android:pathData="M500,242 C504,330 510,415 511,500 C510,522 505,545 500,566 C495,545 490,522 489,500 C490,415 496,330 500,242 Z"
+        android:fillColor="#3C3C3C" android:fillAlpha="0.55" />
+</vector>

@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- App icon: a small version of the clock face. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <path
+        android:pathData="M54,20 a34,34 0 1,0 0.01,0 Z"
+        android:fillColor="#FFFFFF"
+        android:strokeColor="#9EA2A7"
+        android:strokeWidth="3" />
+    <path android:pathData="M54,54 L54,30" android:strokeColor="#232323"
+        android:strokeWidth="4" android:strokeLineCap="round" />
+    <path android:pathData="M54,54 L72,64" android:strokeColor="#232323"
+        android:strokeWidth="3" android:strokeLineCap="round" />
+    <path android:pathData="M54,54 L42,80" android:strokeColor="#1E1E1E"
+        android:strokeWidth="1.2" android:strokeLineCap="round" />
+    <path android:pathData="M54,54 m-4,0 a4,4 0 1,0 8,0 a4,4 0 1,0 -8,0 Z"
+        android:fillColor="#D9B44A" />
+</vector>
