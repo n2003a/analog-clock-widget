@@ -46,3 +46,16 @@ wake the app on a schedule.
 ```
 
 You need JDK 17 and the Android SDK (compile SDK 34, build-tools 34.0.0).
+
+## Test it on the phone (checklist)
+
+The widget has not been run on a real phone by the author of the code, so check these:
+
+1. Install the APK and add the widget from the Widgets list — it appears with a clock preview.
+2. The face matches the reference photo: white dial, silver rim, black 1–12, minute ticks, gold pin.
+3. The second hand jumps once per second and stays in step with the clock in the status bar.
+4. The hour and minute hands show the correct time.
+5. Resize the widget smaller and larger — it stays round and the hands stay centred.
+6. Tap the clock — the clock app's alarms screen opens (nothing happens if no clock app is installed).
+7. Reboot the phone — the widget comes back on the home screen and still ticks.
+8. Change the phone's time zone — the widget follows it.
